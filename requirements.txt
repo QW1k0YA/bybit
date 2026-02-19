@@ -1,0 +1,6 @@
+# 定时交易系统依赖
+pybit==5.9.0
+pandas==2.0.3
+requests==2.31.0
+schedule==1.2.0
+urllib3==2.0.4

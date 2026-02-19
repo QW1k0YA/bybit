@@ -1,0 +1,29 @@
+2026-02-19 19:55:59 - ScheduledTrading - INFO - ============================================================
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 🚀 Bybit 定时量化交易系统启动
+2026-02-19 19:55:59 - ScheduledTrading - INFO - ============================================================
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 交易间隔: 60秒
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 杠杆倍数: 5x
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 运行时长: 无限期运行（按 Ctrl+C 停止）
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 日志文件: logs/trading_20260219_195559.log
+2026-02-19 19:55:59 - ScheduledTrading - INFO - ============================================================
+
+2026-02-19 19:55:59 - ScheduledTrading - INFO - [1] 连接测试...
+2026-02-19 19:55:59 - ScheduledTrading - INFO - ✓ Bybit Testnet 连接成功
+2026-02-19 19:55:59 - ScheduledTrading - INFO - [2] 查询账户信息...
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 💰 USDT 余额: 9999.13
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 💡 以5x杠杆，最多可开约 1999.83 USDT 保证金的仓位
+2026-02-19 19:55:59 - ScheduledTrading - INFO - 
+[3] 设置杠杆倍数: 5x
+2026-02-19 19:56:00 - ScheduledTrading - WARNING - ⚠️ 杠杆设置可能失败: {'error': 'leverage not modified (ErrCode: 110043) (ErrTime: 11:56:00).\nRequest → POST https://api-testnet.bybit.com/v5/position/set-leverage: {"category": "linear", "symbol": "ETHUSDT", "buyLeverage": "5", "sellLeverage": "5"}.'}
+2026-02-19 19:56:00 - ScheduledTrading - INFO - 
+[4] 初始化双均线合约策略...
+2026-02-19 19:56:00 - ScheduledTrading - INFO - ✓ 策略已初始化
+
+2026-02-19 19:56:00 - ScheduledTrading - INFO - [5] 启动定时交易...
+2026-02-19 19:56:19 - ScheduledTrading - INFO - 
+============================================================
+2026-02-19 19:56:19 - ScheduledTrading - INFO - 🛑 用户停止信号，系统关闭
+2026-02-19 19:56:19 - ScheduledTrading - INFO - ============================================================
+2026-02-19 19:56:19 - ScheduledTrading - INFO - 
+✅ 定时交易系统已安全关闭
+2026-02-19 19:56:19 - ScheduledTrading - INFO - 运行时长: 0.3 分钟

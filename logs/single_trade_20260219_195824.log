@@ -1,0 +1,27 @@
+2026-02-19 19:58:24 - SingleTrading - INFO - ============================================================
+2026-02-19 19:58:24 - SingleTrading - INFO - Bybit Testnet 合约量化交易系统
+2026-02-19 19:58:24 - SingleTrading - INFO - ============================================================
+2026-02-19 19:58:24 - SingleTrading - INFO - 杠杆倍数: 5x
+2026-02-19 19:58:24 - SingleTrading - INFO - 日志文件: logs/single_trade_20260219_195824.log
+2026-02-19 19:58:24 - SingleTrading - INFO - ============================================================
+
+2026-02-19 19:58:24 - SingleTrading - INFO - [1] 连接测试...
+2026-02-19 19:58:25 - SingleTrading - INFO - ✓ 连接成功
+2026-02-19 19:58:25 - SingleTrading - INFO - 
+[2] 查询 USDT 余额...
+2026-02-19 19:58:25 - SingleTrading - INFO - 💰 USDT 余额: 9999.13
+2026-02-19 19:58:25 - SingleTrading - INFO - 💡 最多可开约 1999.83 USDT 保证金的仓位 (5x杠杆)
+2026-02-19 19:58:25 - SingleTrading - INFO - 
+[3] 设置杠杆倍数: 5x...
+2026-02-19 19:58:25 - SingleTrading - ERROR - ❌ 杠杆设置失败: leverage not modified (ErrCode: 110043) (ErrTime: 11:58:25).
+Request → POST https://api-testnet.bybit.com/v5/position/set-leverage: {"category": "linear", "symbol": "ETHUSDT", "buyLeverage": "5", "sellLeverage": "5"}.
+2026-02-19 19:58:25 - SingleTrading - INFO - 
+[4] 运行双均线合约策略（ETHUSDT）...
+2026-02-19 19:58:25 - SingleTrading - INFO - 📊 合约策略信号: 做空 | 价格: $1952.88
+2026-02-19 19:58:25 - SingleTrading - DEBUG - 短均线(10): 1967.98, 长均线(50): 1978.77
+2026-02-19 19:58:25 - SingleTrading - INFO - 持仓状态 -> Sell 0.0300 ETH | 未实现盈亏: $6.62
+2026-02-19 19:58:25 - SingleTrading - INFO - 
+============================================================
+2026-02-19 19:58:25 - SingleTrading - INFO - ✅ 策略执行完成
+2026-02-19 19:58:25 - SingleTrading - INFO - ============================================================
+2026-02-19 19:58:25 - SingleTrading - INFO - 📌 合约持仓查询: https://testnet.bybit.com/trade/derivatives/usdt-perpetual/ETHUSDT

@@ -1,0 +1,27 @@
+2026-02-19 23:50:58 - SingleTrading - INFO - ============================================================
+2026-02-19 23:50:58 - SingleTrading - INFO - Bybit Testnet 合约量化交易系统
+2026-02-19 23:50:58 - SingleTrading - INFO - ============================================================
+2026-02-19 23:50:58 - SingleTrading - INFO - 杠杆倍数: 5x
+2026-02-19 23:50:58 - SingleTrading - INFO - 日志文件: logs/single_trade_20260219_235058.log
+2026-02-19 23:50:58 - SingleTrading - INFO - ============================================================
+
+2026-02-19 23:50:58 - SingleTrading - INFO - [1] 连接测试...
+2026-02-19 23:51:01 - SingleTrading - INFO - ✓ 连接成功
+2026-02-19 23:51:01 - SingleTrading - INFO - 
+[2] 查询 USDT 余额...
+2026-02-19 23:51:01 - SingleTrading - INFO - 💰 USDT 余额: 10038.32
+2026-02-19 23:51:01 - SingleTrading - INFO - 💡 最多可开约 2007.66 USDT 保证金的仓位 (5x杠杆)
+2026-02-19 23:51:01 - SingleTrading - INFO - 
+[3] 设置杠杆倍数: 5x...
+2026-02-19 23:51:02 - SingleTrading - INFO - ✓ 杠杆确认: 5x（已是目标值，无需重新设置）
+2026-02-19 23:51:02 - SingleTrading - INFO - 
+[4] 运行双均线合约策略（ETHUSDT）...
+2026-02-19 23:51:03 - SingleTrading - INFO - 📊 合约策略信号: 做空 | 价格: $1921.80
+2026-02-19 23:51:03 - SingleTrading - DEBUG - 短均线(10): 1952.86, 长均线(50): 1975.39
+2026-02-19 23:51:03 - SingleTrading - INFO - 持仓状态 -> Sell 0.0300 ETH | 未实现盈亏: $53.66
+2026-02-19 23:51:03 - SingleTrading - DEBUG - 动态仓位计算 -> 余额: 10038.32 USDT, risk_pct: 0.0200, margin: 200.7664 USDT, notional: 1003.8322 USDT, price: 1921.80, qty: 0.5223
+2026-02-19 23:51:03 - SingleTrading - INFO - 
+============================================================
+2026-02-19 23:51:03 - SingleTrading - INFO - ✅ 策略执行完成
+2026-02-19 23:51:03 - SingleTrading - INFO - ============================================================
+2026-02-19 23:51:03 - SingleTrading - INFO - 📌 合约持仓查询: https://testnet.bybit.com/trade/derivatives/usdt-perpetual/ETHUSDT

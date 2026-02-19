@@ -1,0 +1,69 @@
+2026-02-19 23:52:06 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:52:06 - ScheduledTrading - INFO - 🚀 Bybit 定时量化交易系统启动
+2026-02-19 23:52:06 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:52:06 - ScheduledTrading - INFO - 交易间隔: 60秒
+2026-02-19 23:52:06 - ScheduledTrading - INFO - 杠杆倍数: 5x
+2026-02-19 23:52:06 - ScheduledTrading - INFO - 运行时长: 无限期运行（按 Ctrl+C 停止）
+2026-02-19 23:52:06 - ScheduledTrading - INFO - 日志文件: logs/trading_20260219_235206.log
+2026-02-19 23:52:06 - ScheduledTrading - INFO - ============================================================
+
+2026-02-19 23:52:06 - ScheduledTrading - INFO - [1] 连接测试...
+2026-02-19 23:52:07 - ScheduledTrading - INFO - ✓ Bybit Testnet 连接成功
+2026-02-19 23:52:07 - ScheduledTrading - INFO - [2] 查询账户信息...
+2026-02-19 23:52:07 - ScheduledTrading - INFO - 💰 USDT 余额: 10038.32
+2026-02-19 23:52:07 - ScheduledTrading - INFO - 💡 以5x杠杆，最多可开约 2007.66 USDT 保证金的仓位
+2026-02-19 23:52:07 - ScheduledTrading - INFO - 
+[3] 设置杠杆倍数: 5x
+2026-02-19 23:52:07 - ScheduledTrading - INFO - ✓ 杠杆确认: 5x（已是目标值，无需重新设置）
+2026-02-19 23:52:07 - ScheduledTrading - INFO - 
+[4] 初始化双均线合约策略...
+2026-02-19 23:52:07 - ScheduledTrading - INFO - ✓ 策略已初始化
+
+2026-02-19 23:52:07 - ScheduledTrading - INFO - [5] 启动定时交易...
+2026-02-19 23:53:07 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:53:07 - ScheduledTrading - INFO - 开始执行定时交易检查
+2026-02-19 23:53:07 - ScheduledTrading - INFO - 当前时间: 2026-02-19 23:53:07
+2026-02-19 23:53:07 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:53:08 - ScheduledTrading - INFO - 📊 合约策略信号: 做空 | 价格: $1917.36
+2026-02-19 23:53:08 - ScheduledTrading - DEBUG - 短均线(10): 1952.42, 长均线(50): 1975.30
+2026-02-19 23:53:08 - ScheduledTrading - INFO - 持仓状态 -> Sell 0.0300 ETH | 未实现盈亏: $54.14
+2026-02-19 23:53:08 - ScheduledTrading - DEBUG - 动态仓位计算 -> 余额: 10038.32 USDT, risk_pct: 0.0200, margin: 200.7664 USDT, notional: 1003.8322 USDT, price: 1917.36, qty: 0.5235
+2026-02-19 23:53:08 - ScheduledTrading - INFO - ✅ 交易检查完成
+
+2026-02-19 23:54:08 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:54:08 - ScheduledTrading - INFO - 开始执行定时交易检查
+2026-02-19 23:54:08 - ScheduledTrading - INFO - 当前时间: 2026-02-19 23:54:08
+2026-02-19 23:54:08 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:54:09 - ScheduledTrading - INFO - 📊 合约策略信号: 做空 | 价格: $1926.24
+2026-02-19 23:54:09 - ScheduledTrading - DEBUG - 短均线(10): 1953.31, 长均线(50): 1975.48
+2026-02-19 23:54:10 - ScheduledTrading - INFO - 持仓状态 -> Sell 0.0300 ETH | 未实现盈亏: $54.14
+2026-02-19 23:54:10 - ScheduledTrading - DEBUG - 动态仓位计算 -> 余额: 10038.32 USDT, risk_pct: 0.0200, margin: 200.7664 USDT, notional: 1003.8322 USDT, price: 1926.24, qty: 0.5211
+2026-02-19 23:54:10 - ScheduledTrading - INFO - ✅ 交易检查完成
+
+2026-02-19 23:55:10 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:55:10 - ScheduledTrading - INFO - 开始执行定时交易检查
+2026-02-19 23:55:10 - ScheduledTrading - INFO - 当前时间: 2026-02-19 23:55:10
+2026-02-19 23:55:10 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:55:10 - ScheduledTrading - INFO - 📊 合约策略信号: 做空 | 价格: $1926.24
+2026-02-19 23:55:10 - ScheduledTrading - DEBUG - 短均线(10): 1953.31, 长均线(50): 1975.48
+2026-02-19 23:55:12 - ScheduledTrading - INFO - 持仓状态 -> Sell 0.0300 ETH | 未实现盈亏: $54.14
+2026-02-19 23:55:12 - ScheduledTrading - DEBUG - 动态仓位计算 -> 余额: 10038.32 USDT, risk_pct: 0.0200, margin: 200.7664 USDT, notional: 1003.8322 USDT, price: 1926.24, qty: 0.5211
+2026-02-19 23:55:12 - ScheduledTrading - INFO - ✅ 交易检查完成
+
+2026-02-19 23:56:12 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:56:12 - ScheduledTrading - INFO - 开始执行定时交易检查
+2026-02-19 23:56:12 - ScheduledTrading - INFO - 当前时间: 2026-02-19 23:56:12
+2026-02-19 23:56:12 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:56:12 - ScheduledTrading - INFO - 📊 合约策略信号: 做空 | 价格: $1917.36
+2026-02-19 23:56:12 - ScheduledTrading - DEBUG - 短均线(10): 1952.42, 长均线(50): 1975.30
+2026-02-19 23:56:13 - ScheduledTrading - INFO - 持仓状态 -> Sell 0.0300 ETH | 未实现盈亏: $54.61
+2026-02-19 23:56:13 - ScheduledTrading - DEBUG - 动态仓位计算 -> 余额: 10038.32 USDT, risk_pct: 0.0200, margin: 200.7664 USDT, notional: 1003.8322 USDT, price: 1917.36, qty: 0.5235
+2026-02-19 23:56:13 - ScheduledTrading - INFO - ✅ 交易检查完成
+
+2026-02-19 23:56:17 - ScheduledTrading - INFO - 
+============================================================
+2026-02-19 23:56:17 - ScheduledTrading - INFO - 🛑 用户停止信号，系统关闭
+2026-02-19 23:56:17 - ScheduledTrading - INFO - ============================================================
+2026-02-19 23:56:17 - ScheduledTrading - INFO - 
+✅ 定时交易系统已安全关闭
+2026-02-19 23:56:17 - ScheduledTrading - INFO - 运行时长: 4.2 分钟
